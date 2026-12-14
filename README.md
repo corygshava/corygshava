@@ -3,7 +3,7 @@
 Hello there, Welcome to my GitHub.
 
 ## summary
-> I am a **skilled** systems developer who makes systems, websites and automations for small, medium and large scale businesses and I'm commited to solving actual problems rather than just delivering a service
+> I am a **skilled** systems developer who makes systems, websites and automations for small, medium and large scale businesses who is commited to solving actual problems rather than just delivering a service
 
 ## Introduction
 I'm a systems developer with a preference for clean, efficient code that does what its supposed to in as few lines as possible (yes, we exist and have not been replaced). I work on full stack applications with a strong leaning toward custom builds over bloated frameworks or overbearing AI tools. Whether it's `system and website development`, `game making with unity`, `vibe code cleanup` or `backend design and optimization`, I like getting straight to the point, and reducing as much code as possible while increasing efficiency.
