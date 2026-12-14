@@ -83,7 +83,7 @@ I don’t rarely over-explain, but I always comment where it counts.
 - **Email:** corygprod@duck.com
 - **linkedIn:** https://www.linkedin.com/in/cornelius-shava-ba483224b/
 
-> _"If it works, Know why not just how. If it doesn’t, fix it—then explain."_  
+> _"If it works, Know why not just how. If it doesn’t, fix it; then explain."_  
 	- Me
 
 *thats all, have a nice day*
