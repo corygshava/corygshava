@@ -14,6 +14,7 @@ I'm a systems developer with a preference for clean, efficient code that does wh
 	* HTML
 	* CSS
 	* JavaScript
+ 	* typeScript
 	* PHP
 	* SQL
 	* postgres
@@ -21,6 +22,11 @@ I'm a systems developer with a preference for clean, efficient code that does wh
 	* C# (unity & .NET setup)
 	* C
 	* python
+- **Frameworks I Know:**
+  	* Next JS
+  	* Laravel 11+
+  	* CodeIgniter
+  	* React Native
 - **Webstack 1:**
 	* Custom CSS (using cbl boilerplate)
 	* MySQL (mysqli) or postgres or sqlite for db
